@@ -1,6 +1,6 @@
 17979 misleading lines.
 
-| id | English | Polish | suggested Polish |
+| id | English | Polish | changed Polish |
 | --- | --- | --- | --- |
 | 10003619847662993665 | Find the Abyss Nexus | Znajdź ślad otchłani | Znajdź Splot Otchłani |
 | 10013695158039610513 | Press {Key:Key_NorAttack} after a successful charged {Staticinfo:Knowledge:Knowledge_Damian_Lunge} to follow up with a rising slash. | Przytrzymaj {Key:Key_NorAttack} po udanym naładowaniu {Staticinfo:Knowledge:Knowledge_Damian_Lunge}, aby wykonać następujące cięcie w górę. | Naciśnij {Key:Key_NorAttack} po udanym naładowaniu {Staticinfo:Knowledge:Knowledge_Damian_Lunge}, aby dokończyć wznoszącym cięciem. |
