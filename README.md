@@ -18,7 +18,7 @@ You need [Definitive Mod Manager (DMM)](https://www.nexusmods.com/crimsondesert/
 
 2. Enable the mod in DMM and start the game with Polish selected.
 
-The intents file uses **V3** format (`"format": 3`, `"format_minor": 1`) and targets `localizationstring_pol.paloc`. DMM applies **17 979** `new_record` intents (string `entry` + category `key` + corrected `value`). See the [V3 Mod Guide](https://www.nexusmods.com/crimsondesert/articles/65) on Nexus for how localization intents work.
+The intents file uses **V3** format (`"format": 3`, `"format_minor": 1`) and targets `localizationstring_pol.paloc`. DMM applies **21 593** `new_record` intents (string `entry` + category `key` + corrected `value`). See the [V3 Mod Guide](https://www.nexusmods.com/crimsondesert/articles/65) on Nexus for how localization intents work.
 
 If something fails to apply, check `mount_log.txt` next to the DMM executable for `[V3_COLLECT]` / `[V3_APPLY]` lines.
 
@@ -34,7 +34,7 @@ Mod release history: [`CHANGELOG.md`](CHANGELOG.md). When you ship a new `dist/`
 | [`dist/polish-fix.json`](dist/polish-fix.json) | Shippable V3 mod (single file may also embed `modinfo`). |
 | [`src/eng/`](src/eng/) | Parsed English string tables used as the source of truth when drafting fixes. |
 | [`src/pol/`](src/pol/) | Parsed official Polish string tables for comparison. |
-| [`CORRECTIONS.md`](CORRECTIONS.md) | Human-readable review log: string id, English, current Polish, changed Polish (~17 979 rows). |
+| [`CORRECTIONS.md`](CORRECTIONS.md) | Human-readable review log: string id, English, current Polish, changed Polish (~21 593 rows). |
 | [`CHANGELOG.md`](CHANGELOG.md) | Version-to-version release notes for players (complements per-string `CORRECTIONS.md`). |
 
 The `src/` dumps are for authoring and review; players only need `dist/`.
